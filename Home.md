@@ -5,8 +5,7 @@ This Code Style Guide aims to lay out conventions and best practices for produci
 We adopt the General Coding Standards by Shopware, with some exceptions, i.e.:
 
 1. Unix-like newlines (Line Feed/LF, \n)
-2. 4 spaces for indenting, not tabs
-  2.1 _2 spaces for indenting in CSS/Less_
+2. 4 spaces for indenting, not tabs. __2__ _spaces for indenting_ for CSS/Less
 3. UTF-8 without BOM File encoding
 4. No trailing white spaces
 
