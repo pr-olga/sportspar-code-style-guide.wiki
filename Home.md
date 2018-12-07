@@ -17,10 +17,10 @@ Some explanations:
 - If eol of your local project is not set up to Unix LF, you have to convert it to `\n` or check out the commit _a0c1f1cf_ (convert eol to \n) of _feature/SSS-371_ branch
 - Shopware CSS coding style is characterized by very deeply nesting of selectors. It follows,  that the similar deeply nested selectors' structure must be represented in order to achieve the same specificity of the current selector. In some cases, it can result in a cascading structure up to seven levels, which, in turn, has a negative effect not only on performance but also on readability. For that reason, the code indenting for CSS/LESS-Files is __2__ and not 4.
 
-## [CSS/LESS Code Style Guide](css/css-home)
+## [CSS/LESS Code Style Guide](css-home)
 
-## [JS Code Style Guide](js/js-home)
+## [JS Code Style Guide](js-home)
 
-## [PHP Code Style Guide](php/php-home)
+## [PHP Code Style Guide](php-home)
 
-## [GIT Style Guide](git/git-home)
+## [GIT Style Guide](git-home)
