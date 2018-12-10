@@ -3,11 +3,11 @@
 _There are only two hard things in Computer Science: cache invalidation and naming things._
 -- _Phil Karlton_
 
-Shopware Guidelines are based on the modified mixture of BEM and SMACCS. In order to preserve contiguity, we have to adopt these style. Next, we are taking a closer look on it and point out the most confusing parts of this mixtured framework and how to deal with it.
+Shopware Guidelines are based on the modified mixture of BEM and SMACSS. In order to preserve contiguity, we have to adopt these style. Next, we are taking a closer look on it and point out the most confusing parts of this mixtured framework and how to deal with it.
 
 __Object/Block__
 
-1. The names for object (or block in BEM terminilogy) reflect the __purpose__ of the element in question and __not__ its presentation. They answer the question _What is it?_ and not _What does it look like?_ A Rule of Thumb for objects: _Describe the content (i.e. semantics) and not presentation_
+1. The names for an object (or block in BEM terminilogy) reflect the __purpose__ of the element in question and __not__ its presentation. They answer the question _What is it?_ and not _What does it look like?_ A Rule of Thumb for objects: _Describe the content (i.e. semantics) and not the presentation_
     ```diff
     - .blue {...}
     - .left {...}
@@ -37,7 +37,7 @@ __Modifiers__
 
 According to BEM and Shopware's Documentation, modifiers describe (i) appearance (_What does it look like?_), (ii) state (_How is it different from the others?_) and (iii) behaviour (_How does it behave?_).
 
-The naming conventions that are not allowed for objects/blocks are standard for modifiers. A Rule of Thumb for a modifier: _Describe the presentation and not content_
+The naming conventions that are not allowed for objects/blocks are standard for modifiers. A Rule of Thumb for a modifier: _Describe the presentation and not the content_
 
 
 ### Naming Conventions: Syntax
