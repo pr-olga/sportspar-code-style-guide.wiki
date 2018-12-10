@@ -46,7 +46,7 @@ __Parent-Child Relationship__
 
 This relationship occurs between two objects of different levels.
 
-The motivation behind this rule is (i) to increase the perfomance, (ii) promote the readability and (iii)simplify the maintaining. So far the system allows to do it, one should put the class name at the lowest possible level, and, at the same time, this name must be informative, so that one could easily get the reference to a particluar element. BEM-Syntax  solves this problem by providing the following structure:
+The motivation behind this rule is (i) to increase the perfomance, (ii) promote the readability and (iii)      simplify the maintaining. So far the system allows to do it, one should put the class name at the lowest possible level, and, at the same time, this name must be informative, so that one could easily get the reference to a particluar element. BEM-Syntax  solves this problem by providing the following structure:
 
 Instead of using this:
 
@@ -95,7 +95,7 @@ Modifiers could apply to any object. To define it, Shopware provides the prefix 
 }
 ```
 
-## Subclassing objects
+### Subclassing objects
 
 The Shopware's Guidelines introduce _subclassing_ objects: _This is useful when you want to extend the properties of the object & define additional properties._
 
@@ -219,16 +219,16 @@ Do not repeat yourself!
 
 ```diff
 - .title {
--  display: block;
--  color: red;
--  .unitize(font-size, 22);
+-   display: block;
+-   color: red;
+-   .unitize(font-size, 22);
 - }
 
 - @media only screen and (min-width: @tabletViewportWidth) {
 -   .title {
--    display: block;
--    color: red;
--    .unitize(font-size, 26);
+-     display: block;
+-     color: red;
+-     .unitize(font-size, 26);
 -  }
 - }
 
@@ -243,14 +243,14 @@ Do not repeat yourself!
 
 ```diff
 + .title {
-+  display: block;
-+  color: red;
-+  .unitize(font-size, 22);
++   display: block;
++   color: red;
++   .unitize(font-size, 22);
 + }
 
 + @media only screen and (min-width: @tabletViewportWidth) {
 +   .title {
-+    .unitize(font-size, 26);
++     .unitize(font-size, 26);
 +  }
 + }
 
