@@ -37,7 +37,7 @@ Instead of using this:
 -.post .title {
 -    font-size: 2em;
 -    font-weight: normal;
-}
+-}
 ```
 
 BEM (_in Shopware's interpretation_) suggests to do it this way
@@ -49,7 +49,7 @@ BEM (_in Shopware's interpretation_) suggests to do it this way
 +.post--title {
 +    font-size: 2em;
 +    font-weight: normal;
-}
++}
 ```
 
 The double hyphen `--` represents the parent-child relationship between the elements `.post` and `.title` and saves one nesting level.
@@ -118,8 +118,6 @@ Otherwise these name are generic.
 5. Generic names are simply a fallback for elements that have no particular meaning different from their siblings. They are typically needed as helpers and contain content names.
     ```diff
     - .btn-green { … }
-    ```
-    ```diff
     + .btn-default { … }
     ```
 
@@ -132,9 +130,6 @@ Unless necessary (for example, with helper classes), do not use element names in
 ```diff
 - ul#example { … }
 - div.error { … }
-```
-
-```diff
 + .example { … }
 + .error { … }
 ```
@@ -150,23 +145,6 @@ Do not use _camelCase style_. Separate words in ID and class names by a hyphen (
 - .blockGroup {...}
 + .block-group {...}
 ```
-
-### Put the class name at the lowest possible level
-
-It impacts how classes will be named. Always use the class name directly on the HTML element you want to style, even if seems to cost an extra effort.
-
-Further readings:
-- https://css-tricks.com/strategies-keeping-css-specificity-low/#article-header-id-3
-
-### Naming Conventions
-
-Follow BEM naming convention for classes. Again, the only thing we do differently is prefix all classes with #{$prefix}--.
-
-.#{$prefix}--block
-.#{$prefix}--block__element
-.#{$prefix}--block--modifier
-Avoid nesting selectors, this will make it easier to maintain in the future.
-
 
 ## CSS Formatting Rules
 '_Good Code is self-documenting_'
