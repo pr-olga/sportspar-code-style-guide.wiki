@@ -210,7 +210,7 @@ Always put a blank line between rules.
 +}
 ```
 
-Do not put blank line if the the elements are nested inside parent _less_-element.
+Do not put blank line if the the elements are nested inside parent _less_-element and there is no property declaration in between.
 
 ```diff
 -.emotion--banner-slider {
