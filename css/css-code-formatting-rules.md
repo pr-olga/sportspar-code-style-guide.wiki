@@ -1,4 +1,4 @@
-## CSS Formatting Rules
+## CSS Code Formatting Rules
 
 ### Declaration Order
 

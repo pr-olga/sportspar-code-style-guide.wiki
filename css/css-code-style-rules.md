@@ -1,4 +1,4 @@
-## CSS/LESS Style Rules
+## CSS/LESS Code Style Rules
 
 ### Naming Conventions: Semantics
 

@@ -18,11 +18,11 @@ All code has to be lowercase. This applies to:
 ### Indentation
 For CSS/LESS files, we use 2 spaces indentation.
 
-## [CSS/LESS Style Rules](css-style-rules)
+## [CSS/LESS Code Style Rules](css-code-style-rules)
 
-## [CSS Formatting Rules](css-formatting-rules)
+## [CSS Code Formatting Rules](css-code-formatting-rules)
 
-## [General Meta Rules](css-meta-rules)
+## [General Code Meta Rules](css-code-meta-rules)
 
 ## Further readings
 The current Code Style Guide is based on the following Guidelines and Methodologies:

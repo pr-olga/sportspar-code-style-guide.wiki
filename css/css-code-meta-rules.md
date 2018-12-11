@@ -1,4 +1,4 @@
-## General Meta Rules
+## General Code Meta Rules
 '_Good Code is self-documenting_'
 
 
