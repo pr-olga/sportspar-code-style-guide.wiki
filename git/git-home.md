@@ -2,13 +2,26 @@
 
 ## Branching
 
-In order to preserve clear branching and commit structures and simplify updating (merging) divergent branches, use _subbranches_ of the main Issue Tracker. It looks as follows
- <img src="https://github.com/pr-olga/sportspar-code-style-guide/blob/master/diagram_branching.svg" width="100%" height="100%">
+In order to preserve clear branching and commit structures and simplify updating (merging) divergent branches, use _subbranches_ of the main Issue Tracker. It looks as follows:
+ <img src="https://github.com/pr-olga/sportspar-code-style-guide/blob/master/diagram_branching.svg" width="60%" height="60%">
 
+where:
+ 1. __dev__: develop
+ 1. __feature:__ feature/SSS-XXX
+ 2. __feature_x1:__ feature/SSS-XXX_[short name of assignment]
+
+The structure has the following hierarchy:
+
+```
+develop
+|_ feature/SSS-XXX
+  |_ feature/SSS-XXX_x1
+  |_ feature/SSS-XXX_x2
+```
 
 ## Commit Messages
 
-A commit messages consists of two parts: (i) title and (ii) body.
+A commit message consists of two parts: (i) title and (ii) body.
 
 ### Title
 
