@@ -1,5 +1,19 @@
 ## CSS Code Formatting Rules
 
+### Capitalization
+
+Use only lowercase. There are browser problems with case sensitivity, so we are safe always lowercasing.
+
+All code has to be lowercase. This applies to:
+- selectors
+- properties
+- property values (with the exception of strings)
+
+```diff
+- background-color: #EA3737;
++ background-color: #ea3737;
+```
+
 ### Declaration Order
 
 Cluster related properties accoring to positioning and box-model. The order must be the following:

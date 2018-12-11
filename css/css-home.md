@@ -1,28 +1,14 @@
 # CSS/LESS Code Style Guide
 
-## General Formatting Rules
-
-### Capitalization
-
-Use only lowercase. There are browser problems with case sensitivity, so we are safe always lowercasing.
-
-All code has to be lowercase. This applies to:
-- selectors
-- properties
-- property values (with the exception of strings)
-
-```diff
-- background-color: #EA3737;
-+ background-color: #ea3737;
-```
-### Indentation
-For CSS/LESS files, we use 2 spaces indentation.
-
 ## [CSS/LESS Code Style Rules](css-code-style-rules)
 
-## [CSS Code Formatting Rules](css-code-formatting-rules)
+## [CSS/LESS Code Formatting Rules](css-code-formatting-rules)
 
-## [General Code Meta Rules](css-code-meta-rules)
+## [CSS/LESS Code Meta Rules](css-code-meta-rules)
+
+## [Style Guide](css-style-guide)
+
+## [Component Library](css-component-library)
 
 ## Further readings
 The current Code Style Guide is based on the following Guidelines and Methodologies:
