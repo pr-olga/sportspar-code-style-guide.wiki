@@ -1,3 +1,5 @@
+## CSS/LESS Style Rules
+
 ### Naming Conventions: Semantics
 
 _There are only two hard things in Computer Science: cache invalidation and naming things._
@@ -99,7 +101,7 @@ Modifiers could apply to any object. To define it, Shopware provides the prefix 
 
 The Shopware's Guidelines introduce _subclassing_ objects: _This is useful when you want to extend the properties of the object & define additional properties._
 
-The only possible situation to have a use for this concept if we can apply (i) neither parent-child relationship (ii) nor modification. This element must be an object (or _block_ in BEM-Terminology) and could not be extended by any other way. It seems to be very seldom situation. It could look as follows:
+The only possible situation to have a use for this concept if we can apply (i) neither parent-child relationship (ii) nor modification. This element must be an object (or _block_ in BEM-Terminology) and could not be extended in another way. It seems to be very seldom situation. It could look as follows:
 
 ```diff
 + <div class="object"></div>
@@ -111,7 +113,7 @@ The only possible situation to have a use for this concept if we can apply (i) n
 
 ### Type Selectors
 
-Avoid qualifying ID and class names with type selectors, it is useful for performance reasons.
+Avoid qualifying ID and class names with type selectors, because of performance reasons.
 
 Unless necessary (for example, with helper classes), do not use element names in conjunction with IDs or classes. It is also considered bad practice to use IDs in your CSS files.
 
@@ -146,7 +148,7 @@ Use Shorthands.
 Omit unit specification after `0` values. `0 === 0`
 
 ```diff
-- margin: 0em;
+- margin: 0rem;
 - padding: 0px;
 - .unitize-height(0);
 + margin: 0;
@@ -170,33 +172,6 @@ Shopware has a big amount of mixins that you should take advantage of.
 + .unitize(font-size, 0.8);
 ```
 
-### Empty Rules
-Do not use empty rules, they pollute the code and make it larger.
-
-```diff
-- &.payment--transfer {
--
-- }
-
-- @media only screen and (min-width: @tabletLandscapeViewportWidth) {
--
-- }
-```
-### Comments
-Delete all unnessesary comments. The comment is important if it provides any explanation or information that is helpful for understanding.
-
-```diff
-- .link-default {
--   .unitize(margin-right, 5);
--   //.unitize(width, 60);
--   //.unitize(height, 60);
-- }
-
-+ .link-default {
-+   .unitize(margin-right, 5);
-+ }
-```
-
 ### Hexadecimal Notation
 Use 3-character hexadecimal notation where possible.
 
@@ -211,52 +186,4 @@ Do not use _camelCase_ style. Separate words in ID and class names by a hyphen `
 ```diff
 - .blockGroup {...}
 + .block-group {...}
-```
-
-### DRY
-
-Do not repeat yourself!
-
-```diff
-- .title {
--   display: block;
--   color: red;
--   .unitize(font-size, 22);
-- }
-
-- @media only screen and (min-width: @tabletViewportWidth) {
--   .title {
--     display: block;
--     color: red;
--     .unitize(font-size, 26);
--  }
-- }
-
-- @media only screen and (min-width: @desktopViewportWidth) {
--  .title {
--    display: block;
--    color: red;
--    .unitize(font-size, 30);
--  }
-- }
-```
-
-```diff
-+ .title {
-+   display: block;
-+   color: red;
-+   .unitize(font-size, 22);
-+ }
-
-+ @media only screen and (min-width: @tabletViewportWidth) {
-+   .title {
-+     .unitize(font-size, 26);
-+  }
-+ }
-
-+ @media only screen and (min-width: @desktopViewportWidth) {
-+  .title {
-+    .unitize(font-size, 30);
-+  }
-+ }
 ```
