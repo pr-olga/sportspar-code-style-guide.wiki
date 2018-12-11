@@ -5,7 +5,7 @@
 _There are only two hard things in Computer Science: cache invalidation and naming things._
 -- _Phil Karlton_
 
-Shopware Guidelines are based on the modified mixture of BEM and SMACSS. In order to preserve contiguity, we have to adopt these style. Next, we are taking a closer look on it and point out the most confusing parts of this mixtured framework and how to deal with it.
+Shopware Guidelines are based on the modified mixture of [BEM](https://en.bem.info/) and [SMACSS](https://smacss.com/). In order to preserve contiguity, we have to adopt these style. Next, we are taking a closer look on it and point out the most confusing parts of this mixtured framework and how to deal with it.
 
 __Object/Block__
 

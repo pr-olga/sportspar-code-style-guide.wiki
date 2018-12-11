@@ -22,10 +22,7 @@ For CSS/LESS files, we use 2 spaces indentation.
 
 ## [CSS Formatting Rules](css-formatting-rules)
 
-## General Meta Rules
-
-### Comments
-'_Good Code is self-documenting_'
+## [General Meta Rules](css-meta-rules)
 
 ## Further readings
 The current Code Style Guide is based on the following Guidelines and Methodologies:
