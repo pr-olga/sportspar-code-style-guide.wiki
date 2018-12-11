@@ -33,6 +33,10 @@ Cluster related properties accoring to positioning and box-model. The order must
 }
 ```
 
+### Media Queries
+
+Place media queries __next__ to the object in question. It is  hard to maintain the code where all selectors are put inside one query. Think in objects (blocks/components)!
+
 ### DRY
 
 Do not repeat yourself!
