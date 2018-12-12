@@ -24,5 +24,10 @@ Shopware provides media queris for the Responsive theme and does not ressomend t
 
  ### Colors
 
- - primary yellow: `#ffd500`
- - secondary yellow: `#d9b600`
+ - primary yellow: `#ffd500` defined as `@yellow`
+ - secondary yellow: `#d9b600`  defined as `@yellow-second`
+ - primary-red: `#fd122a` defined as `@red`
+ - secondary-red: `#780202` defined as `@red-second`
+ - black: `#000` defined as `@black`
+ - dark grey: `#252525` defined as `@grey-dark`
+ - light grey `#f6f6f6` defined as `@grey-light`
