@@ -24,5 +24,5 @@ Shopware provides media queris for the Responsive theme and does not ressomend t
 
  ### Colors
 
- - primary yellow: `#ffd500` <span style="color:#ffd500">primary yellow</span>
- - secondary yellow: `#d9b600` <span style="color:#d9b600">secondary yellow</span>
+ - primary yellow: `#ffd500`
+ - secondary yellow: `#d9b600`

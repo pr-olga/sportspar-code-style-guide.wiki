@@ -168,8 +168,9 @@ Include leading `0`s in decimal values for readability.
 Shopware has a big amount of mixins that you should take advantage of.
 
 ```diff
-- font-size: 0.8px;
-+ .unitize(font-size, 0.8);
+- font-size: 18px;
+- font-size: 1.125rem;
++ .unitize(font-size, 18);
 ```
 
 ### Hexadecimal Notation
