@@ -1,10 +1,10 @@
 # CSS/LESS Code Style Guide
 
-## [CSS/LESS Code Style Rules](css-code-style-rules)
+## [Code Style Rules](css-code-style-rules)
 
-## [CSS/LESS Code Formatting Rules](css-code-formatting-rules)
+## [Code Formatting Rules](css-code-formatting-rules)
 
-## [CSS/LESS Code Meta Rules](css-code-meta-rules)
+## [Code Meta Rules](css-code-meta-rules)
 
 ## [Style Guide](css-style-guide)
 
