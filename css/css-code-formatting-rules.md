@@ -99,6 +99,18 @@ Do not repeat yourself!
 + }
 ```
 
+### Delete Useless Properties
+
+The first two lines in this examples make no sense and file bigger.
+
+```diff
++ .hr--line {
+-    border: solid 0.5px #a5a5a4;
+-    background-color: #a5a5a4;
++    display: none;
++  }
+```
+
 ### Block Content Indentation
 
 Indent all block content with __2__ spaces, that is rules within rules as well as declarations to reflect hierarchy and improve understanding.

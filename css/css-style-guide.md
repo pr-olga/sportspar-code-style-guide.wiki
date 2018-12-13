@@ -12,10 +12,29 @@ Shopware provides media queris for the Responsive theme and does not ressomend t
   @tabletLandscapeViewportWidth: 64em;    // 1024px
   @desktopViewportWidth: 78.75em;         // 1260px
  ```
+ ```less
+ @media only screen and (min-width: @phoneLandscapeViewportWidth) {
+
+ }
+
+ @media only screen and (min-width: @tabletViewportWidth) {
+
+ }
+
+ @media only screen and (min-width: @tabletLandscapeViewportWidth) {
+
+ }
+
+ @media only screen and (min-width: @desktopViewportWidth) {
+
+ }
+```
+
 
  __Custom Breakpoints__
 
  ```less
+  // 368px
   // 570px
   // 840px
   // 1120px
@@ -23,6 +42,8 @@ Shopware provides media queris for the Responsive theme and does not ressomend t
  ```
 
  ### Colors
+
+Use this variables. If you need another color, put it in hexadecimal notation, if possible, or create a new variable with an appropriate documentation.
 
  - primary yellow: `#ffd500` defined as `@yellow`
  - secondary yellow: `#d9b600`  defined as `@yellow-second`

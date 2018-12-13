@@ -111,6 +111,28 @@ The only possible situation to have a use for this concept if we can apply (i) n
 + <div class="sub--object"></div>
 ```
 
+### Wrong Syntax/Semantics
+
+The following syntax is __not__ a part of this Code Style Guide and has no meaning:
+
+```diff
+- .sportspar_savings {...}
+- .savings--left {...}
+```
+
+Possible solutions (depends on the HTML-structure):
+```diff
++ .sportspar-savings {...}
++ .sportspar-savings.is--left {...}
+```
+or
+```diff
++ .sportspar-savings {...}
++ .sportspar-savings--block.is--left {...}
+```
+
+
+
 ### Type Selectors
 
 Avoid qualifying ID and class names with type selectors, because of performance reasons.
@@ -144,7 +166,28 @@ Use Shorthands.
 + padding: 0 1em 2em;
 ```
 
+### Use mixins
+Shopware has a big amount of mixins that you should take advantage of.
+
+```diff
+- font-size: 18px;
+- font-size: 1.125rem;
++ .unitize(font-size, 18);
+```
+
 ### Units
+
+If __not__ possible to use a mixin, set `px` or `%` units only.
+
+```diff
+- padding-top: 0.575rem;
+- font-size: 10pt;
+- margin: 0.9rem;
++ padding-top: 10%;
++ font-size: 10px;
++ margin: 10px;
+```
+
 Omit unit specification after `0` values. `0 === 0`
 
 ```diff
@@ -156,21 +199,14 @@ Omit unit specification after `0` values. `0 === 0`
 + height: 0;
 ```
 
+
+
 ### Leading `0`s
 Include leading `0`s in decimal values for readability.
 
 ```diff
 - .unitize(font-size, .8);
 + .unitize(font-size, 0.8);
-```
-
-### Use mixins
-Shopware has a big amount of mixins that you should take advantage of.
-
-```diff
-- font-size: 18px;
-- font-size: 1.125rem;
-+ .unitize(font-size, 18);
 ```
 
 ### Hexadecimal Notation
