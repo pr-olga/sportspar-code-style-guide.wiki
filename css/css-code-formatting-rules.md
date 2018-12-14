@@ -16,10 +16,22 @@ All code has to be lowercase. This applies to:
 
 ### Declaration Order
 
-Cluster related properties accoring to positioning and box-model. The order must be the following:
+Related property declarations should be grouped together following the order:
+
+ 1. Generated Content
+ 2. Positioning
+ 3. Display & Box Model
+ 4. Visual
+ 5. Typography
+ 6. Animation
+ 7. Other
+
 
 ```css
 .selector {
+  /* Generated Content */
+  content: "";
+
   /* Positioning */
   position: absolute;
   z-index: 10;
@@ -27,6 +39,7 @@ Cluster related properties accoring to positioning and box-model. The order must
   right: 0;
   bottom: 0;
   left: 0;
+  float: left;
 
   /* Display & Box Model */
   display: inline-block;
@@ -38,18 +51,30 @@ Cluster related properties accoring to positioning and box-model. The order must
   border: 10px solid #333;
   .unitize-margin(10);
 
-  /* Other */
+  /* Visual */
   background: #000;
   color: #fff;
-  font-family: sans-serif;
-  .unitize(font-size, 16);
-  text-align: right;
+
+  /* Typography */
+  font: normal 13px "Helvetica Neue", sans-serif;
+  line-height: 1.5;
+  text-align: center;
+
+  /* Animation */
+  transform: opacity 0.2s ease-in-out;
+  transform-origin: right center;
+
+  /* Other */
+  opacity: 1;
+  cursor: pointer;
 }
 ```
 
 ### Media Queries
 
-Place media queries __next__ to the object in question. It is  hard to maintain the code where all selectors are put inside one query. Think in objects (blocks/components)!
+Place media queries __next__ to the object in question. Don't bundle them all at the end of the document. Doing so only makes it easier for folks to miss them in the future. Think in objects (blocks/components)!
+
+*_it follows, media queries bubbling is allowed_
 
 ### DRY
 
@@ -118,8 +143,8 @@ Indent all block content with __2__ spaces, that is rules within rules as well a
 ```css
 @media screen, projection {
   html {
-      background: #fff;
-      color: #444;
+    background: #fff;
+    color: #444;
   }
 }
 ```
@@ -240,7 +265,7 @@ Always put a blank line between rules.
 +}
 ```
 
-Do not put blank line if the the elements are nested inside parent _less_-element and there is no property declaration in between.
+Do not put blank line if the the elements are nested inside a parent _less_-element and there is no property declaration in between.
 
 ```diff
 -.emotion--banner-slider {

@@ -2,7 +2,9 @@
 
 ### Breakpoints
 
-Shopware provides media queris for the Responsive theme and does not ressomend to put custom breakpoints in between. However, it is necessary to add custom media queries sometimes.  In order to maintain the overview, the main breakpoints are listed below.
+Shopware follows __mobile first__ concept:  you start creating your styles for the mobile viewport and proceed upwards by using the min-width media query to start a new breakpoint at the given minimum screen size. It means, you must apply `min-width` media query and __not__ `max-width` media query.
+
+Shopware provides media queries for the Responsive theme and does not reccomend to put custom breakpoints in between. However, it is necessary to add custom media queries sometimes.  In order to maintain the overview, the main breakpoints are listed below.
 
  __Standard Breakpoints__
 
@@ -34,11 +36,21 @@ Shopware provides media queris for the Responsive theme and does not ressomend t
  __Custom Breakpoints__
 
  ```less
+  // 330px
   // 368px
+  // 400px
+  // 440px
   // 570px
+  // 830px
   // 840px
   // 1120px
+  // 1160px
+  // (min-width: 768px) and (max-width: 880px)
   // (min-width: 1120px) and (max-width: 1260px)
+
+
+  // must be deleted:
+  // max-width: 760px
  ```
 
  ### Colors
