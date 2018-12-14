@@ -20,7 +20,7 @@ Related property declarations should be grouped together following the order:
 
  1. Generated Content
  2. Positioning
- 3. Display & Box Model
+ 3. Display & Box Model (Inside out)
  4. Visual
  5. Typography
  6. Animation
@@ -126,7 +126,7 @@ Do not repeat yourself!
 
 ### Delete Useless Properties
 
-The first two lines in this examples make no sense and file bigger.
+If an element does not come up in media queries, the first two lines in this examples must be deleted. They make no sense and file bigger.
 
 ```diff
 + .hr--line {

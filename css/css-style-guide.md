@@ -36,8 +36,9 @@ Shopware provides media queries for the Responsive theme and does not reccomend 
  __Custom Breakpoints__
 
  ```less
-  // 330px
+  // 330px*
   // 368px
+  // 375px
   // 400px
   // 440px
   // 570px
@@ -48,10 +49,10 @@ Shopware provides media queries for the Responsive theme and does not reccomend 
   // (min-width: 768px) and (max-width: 880px)
   // (min-width: 1120px) and (max-width: 1260px)
 
-
-  // must be deleted:
-  // max-width: 760px
+  // max-width: 760px**
  ```
+ *_why do we need queries under 480px? following the mobile-first principle, it must be a standard_
+ **_must be deleted/overwritten_
 
  ### Colors
 

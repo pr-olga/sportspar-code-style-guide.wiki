@@ -23,3 +23,6 @@ There are more informative and very explanatory articles on this topic:
 1. [Mark Brown's Standards Guidelines](https://yellowshoe.com.au/standards/)
 2. [Battling BEM – 5 common problems and how to avoid them](https://medium.com/fed-or-dead/battling-bem-5-common-problems-and-how-to-avoid-them-5bbd23dee319) (but actually, you should not to have any obstacles in this system)
 3. [Strategies for Keeping CSS Specificity Low](https://css-tricks.com/strategies-keeping-css-specificity-low/)
+
+## Tools
+Some helpful scripts are placed in [this repository](https://github.com/pr-olga/shopware-standartize-less). The script _unitize.sh_ convert almost all `px` units to `unitize`-mixin.
