@@ -58,13 +58,14 @@ Shopware provides media queries for the Responsive theme and does not recommend 
 
 Use this variables. If you need another color, put it in hexadecimal notation, if possible, or create a new variable with an appropriate documentation.
 
-| Color                 | Hexadecimal   | Variable          |
-| :-------------------- | ------------- | ----------------- |
-| primary yellow        | `#ffd500`     | `@yellow`         |
-| secondary yellow      | `#d9b600`     | `@yellow-second`  |
-| primary-red           | `#fd122a`     | `@red`            |
-| secondary-red         | `#780202`     | `@red-second`     |
-| black                 | `#000`        | `@black`          |
-| dark grey             | `#252525`     | `@grey-dark`      |
-| light grey            | `#f6f6f6`     | `@grey-light`     |
-| border grey           | `#dfdfdf`     | `@border-color`   |
+| Color                 | Hexadecimal   | Variable              | Usage         |
+| :-------------------- | ------------- | --------------------- | ------------- |
+| primary yellow        | `#ffd500`     | `@yellow`             |               |
+| secondary yellow      | `#d9b600`     | `@yellow-second`      |               |
+| primary-red           | `#fd122a`     | `@red`                |               |
+| secondary-red         | `#780202`     | `@red-second`         |               |
+| black                 | `#000`        | `@black`              |               |
+| dark grey             | `#252525`     | `@grey-dark`          |               |
+| light grey            | `#f6f6f6`     | `@grey-light`         | background    |
+| border grey           | `#dfdfdf`     | `@border-color`       | borders       |
+| lead grey             | `#73787e`     | `@grey-inactive`      | font, inactive|
