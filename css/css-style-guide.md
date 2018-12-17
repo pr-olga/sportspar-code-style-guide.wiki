@@ -56,7 +56,7 @@ Shopware provides media queries for the Responsive theme and does not recommend 
 
  ### Colors
 
-Use this variables. If you need another color, put it in hexadecimal notation, if possible, or create a new variable with an appropriate documentation.
+Use these variables. If you need another color, put it in hexadecimal notation, if possible, or create a new variable with an appropriate documentation.
 
 | Color                 | Hexadecimal   | Variable              | Usage         |
 | :-------------------- | ------------- | --------------------- | ------------- |
