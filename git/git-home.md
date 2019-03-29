@@ -35,7 +35,7 @@ Tc: [commit type]: [Name of Trellocard]
   2. __fix__: a bug fix
   3. __docs__: changes to documentation
   4. __style__: formatting, missing semi colons, etc; no code change
-  5. __refactor__: refactoring production code
+  5. __refractor__: refractoring production code
   6. __test__: adding tests, refactoring test; no production code change
   7. __chore__: updating build tasks, package manager configs, etc; no production code change
 
