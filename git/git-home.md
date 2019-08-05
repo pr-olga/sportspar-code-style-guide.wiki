@@ -27,7 +27,7 @@ A commit message consists of two parts: (i) title and (ii) body.
 
 Title has a following syntax:
 ```
-Tc [number]: [commit type]: [Name of Trellocard]
+Tc [number]: [commit type]: [short description]
 ```
 - Tc := Trellocard
 - commit types:
