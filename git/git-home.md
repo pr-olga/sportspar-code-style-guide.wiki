@@ -38,6 +38,7 @@ Tc [number]: [commit type]: [short description]
   5. __refractor__: refractoring production code
   6. __test__: adding tests, refactoring test; no production code change
   7. __chore__: updating build tasks, package manager configs, etc; no production code change
+  8. __patch__: add changes to vendor code 
 
 ### Body
 Body contains short explanation of commit and its optional.
